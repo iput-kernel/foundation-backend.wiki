@@ -1,5 +1,6 @@
 # IPUT-Kernel/foundation
-foundationは、IPUT-Kernelにアクセスできるダッシュボード形式のWEBアプリケーションである。<br>
+foundationは、IPUT-Kernelにアクセスできるダッシュボード形式のWEBアプリケーションである。
+
 このプロジェクトは最もIPUT-Kernelの根本的な機能を扱うインターフェースであり、統一されたインターフェースの元ユーザーはそれぞれの権限に従ってアクセスできる要素が構成される。
 
 # foundation-backend
