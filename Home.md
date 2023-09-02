@@ -6,7 +6,7 @@ foundationは、IPUT-Kernelにアクセスできるダッシュボード形式�
 # foundation-backend
 foundationはReactによって開発されたフロントエンドと、REST APIを用いて情報を送受信する。
 
-## model
+## Models
 * [Class](Models#Class)
 * [EnglishClass](Models#EnglishClass)
 * Elevator
