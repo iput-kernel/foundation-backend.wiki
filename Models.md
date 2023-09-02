@@ -1,9 +1,5 @@
 ## Class
-英語クラスを除いたクラス情報を格納
-
-### 学部 `department`
-文字列
-英語クラスを除いたクラス情報を格納
+英語クラスを除いたクラス情報
 
 ### 学部 `department`
 文字列
@@ -21,7 +17,7 @@
 > 1<br>2<br>3<br>4
 
 ### クラスメイト `studentId`
-クラスに所属している学生のObjectIdを格納した配列
+クラスに所属している学生のObjectIdの配列
 
 > [<br>"5349b4ddd2781d08c09890f4",<br>"5349b4ddd2781d08c09890f5",<br>...<br>]
 
@@ -39,17 +35,36 @@
 > 1<br>2<br>3<br>4
 
 ### クラスメイト `studentsId`
-クラスに所属している学生のObjectIdを格納した配列
+クラスに所属している学生のObjectIdの配列
 
 > [<br>"5349b4ddd2781d08c09890f4",<br>"5349b4ddd2781d08c09890f5",<br>...<br>]
 
 ### 時間割 `timeTableId`
-クラスに対応する時間割のObjectId> IT<br>DE
-
+クラスに対応する時間割のObjectId
+> IT<br>DE
 
 ***
 
-
 ## Subject
-### 科目名 subjectName
+### 科目名 `subjectName`
 > "英語コミュニケーションIa"<br>"画像・音声認識"<br>"デザインエンジニアリング概論"
+入力必須
+
+### 教員 `teachersId`
+担当する教員のObjectIdの配列
+> [<br>"5349b4ddd2781d08c09890f4",<br>"5349b4ddd2781d08c09890f5",<br>...<br>]
+
+### レビュー `reviewsId`
+授業に対応するレビューのObjectIdの配列
+> [<br>"5349b4ddd2781d08c09890f4",<br>"5349b4ddd2781d08c09890f5",<br>...<br>]
+
+### 学年 `grade`
+> 1<br>2<br3<br>4
+
+### 授業回数 `count`
+> 15<br>30<br>45
+
+### 必修? `isRequire`
+> True<br>False 
+
+***
