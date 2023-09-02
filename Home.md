@@ -6,11 +6,6 @@ foundationは、IPUT-Kernelにアクセスできるダッシュボード形式�
 # foundation-backend
 foundationはReactによって開発されたフロントエンドと、REST APIを用いて情報を送受信する。
 
-## Flamework
-* Node.js
-* Express.js
-* MongoDB
-
 ## model
 * [Class](Models#Class)
 * [EnglishClass](Models#EnglishClass)
@@ -25,3 +20,8 @@ foundationはReactによって開発されたフロントエンドと、REST API
 * Timetable
 * User
 * Week
+
+## Flamework
+* Node.js
+* Express.js
+* MongoDB
