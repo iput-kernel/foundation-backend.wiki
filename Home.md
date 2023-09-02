@@ -7,19 +7,19 @@ foundationは、IPUT-Kernelにアクセスできるダッシュボード形式�
 foundationはReactによって開発されたフロントエンドと、REST APIを用いて情報を送受信する。
 
 ## Models
-* [Class](Models#Class)
-* [EnglishClass](Models#EnglishClass)
-* Elevator
-* Floor
-* Class
-* Post
-* Reviews
-* Room
-* Subject
-* Teacher
-* Timetable
-* User
-* Week
+* [Class](Models#Class) - 英語クラスを除いたクラス
+* [EnglishClass](Models#EnglishClass) - 英語クラス
+* Elevator - エレベーター 止まる階層など
+* Floor - 階に存在する教室など
+* Post - ユーザーの投稿
+* Reviews - 授業へのレビュー、評価
+* Room - ホールを含む教室
+* Subject - 科目
+* Teacher - 教員
+* Timeline - 一日の時間割 
+* Week - 一週間の時間割
+* User - 利用者の情報
+
 
 ## Flamework
 * Node.js
