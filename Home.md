@@ -9,12 +9,12 @@ foundationはReactによって開発されたフロントエンドと、REST API
 ## Models
 * [Class](Models#Class) - 英語クラスを除いたクラス
 * [EnglishClass](Models#EnglishClass) - 英語クラス
+* [Subject](Models#Subject) - 科目
 * Elevator - エレベーター 止まる階層など
 * Floor - 階に存在する教室など
 * Post - ユーザーの投稿
 * Reviews - 授業へのレビュー、評価
 * Room - ホールを含む教室
-* Subject - 科目
 * Teacher - 教員
 * Timeline - 一日の時間割 
 * Week - 一週間の時間割
