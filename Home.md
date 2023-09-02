@@ -13,7 +13,7 @@ foundationはReactによって開発されたフロントエンドと、REST API
 
 ## model
 * [Class](../Models#Class)
-* [EnglishClass](../Models#EnglishClass)
+* [EnglishClass](Models#EnglishClass)
 * Elevator
 * Floor
 * Class
