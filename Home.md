@@ -12,11 +12,11 @@ foundationはReactによって開発されたフロントエンドと、REST API
 * MongoDB
 
 ## model
-* Class
+* [Class](../Models#Class)
+* [EnglishClass](../Models#EnglishClass)
 * Elevator
 * Floor
 * Class
-* EnglishClass
 * Post
 * Reviews
 * Room
