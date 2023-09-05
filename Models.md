@@ -59,12 +59,35 @@
 > [<br>"5349b4ddd2781d08c09890f4",<br>"5349b4ddd2781d08c09890f5",<br>...<br>]
 
 ### 学年 `grade`
-> 1<br>2<br3<br>4
+> 1<br>2<br>3<br>4
 
 ### 授業回数 `count`
 > 15<br>30<br>45
 
 ### 必修? `isRequire`
 > True<br>False 
+
+***
+## Rooms
+教室情報
+### 部屋 `_id`
+大学の部屋
+
+> [<br>"645c3d4084beba073f25578a",<br>"645d583a9e3ef139f8e00383",<br>...<br>]
+
+### 教室名 `roomName`
+文字列
+
+> "教室"<br>"Game Studio/Microsoft"<br>"Network Lab"<br>"Recording Studio"<br>...
+
+### 教室番号 `roomNumber`
+数値
+
+> 371<br>322<br>355<br>357<br>...<br>
+
+### ステータス `status`
+文字列
+
+> ""<br>""<br>...<br>
 
 ***
