@@ -2,8 +2,8 @@
 ```mermaid
 graph TD
     A[Start]
-    B{トークン正しい?}
-    C{ユーザーが存在する?}
+    B{トークンが正しい}
+    C{ユーザーが存在}
     D{"管理者<br>OR<br>信用レベル>=4"}
     E[Create New Teacher]
     F[Save Teacher]
