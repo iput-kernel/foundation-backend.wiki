@@ -3,7 +3,7 @@ graph TD
     A[Start]
     B{Token Valid?}
     C{User Exists?}
-    D{"管理者<br>OR<br>信用レベル４以上？"}
+    D{"管理者<br>OR<br>信用レベル>=4"}
     E[Create New Teacher]
     F[Save Teacher]
     G[Return Saved Teacher]
