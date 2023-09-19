@@ -1,4 +1,4 @@
-## 認証系
+## 認証アルゴリズム
 ```mermaid
 graph TD
     A[Start]
