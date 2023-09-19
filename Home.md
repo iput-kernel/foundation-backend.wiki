@@ -18,6 +18,7 @@ foundationはReactによって開発されたフロントエンドと、REST API
 * Teacher - 教員
 * Timeline - 一日の時間割 
 * Week - 一週間の時間割
+* Schedule - 時間割を含む予定
 * User - 利用者の情報
 
 
