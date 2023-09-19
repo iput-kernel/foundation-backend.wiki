@@ -1,8 +1,9 @@
+## 認証系
 ```mermaid
 graph TD
     A[Start]
-    B{Token Valid?}
-    C{User Exists?}
+    B{トークン正しい?}
+    C{ユーザーが存在する?}
     D{"管理者<br>OR<br>信用レベル>=4"}
     E[Create New Teacher]
     F[Save Teacher]
