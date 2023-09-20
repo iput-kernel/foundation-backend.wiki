@@ -4,7 +4,7 @@ graph TD
     A["入力：リクエスト , JWT"]
     B{トークンが正しい}
     C{ユーザーが存在}
-    D{"管理者<br>OR<br>信用レベル>=4"}
+    D{"管理者<br>OR<br>信用レベル > n "}
     E[Create New Teacher]
     F[Save Teacher]
     G[Return Saved Teacher]
