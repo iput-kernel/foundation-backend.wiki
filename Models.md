@@ -99,3 +99,27 @@
 > [<br>"27",<br>"4",<br>...<br>]
 
 ***
+
+## Floor
+階に存在する教室など
+
+### 階数 `floor`
+数値
+> 27 <br> 28 <br> ...
+
+### 教室 `roomsId`
+教室のObjectIdの配列
+> [<br>]
+
+***
+
+## Post
+ユーザーの投稿
+
+### UserId
+
+### desc
+
+### img
+
+### likes
